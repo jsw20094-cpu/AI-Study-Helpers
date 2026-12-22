@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI 학습 도우미 - 시작 코드</title>
+<style>body{font-family:system-ui,sans-serif;background:#f3f7fb;color:#13223a;padding:30px;max-width:750px;margin:auto}main{background:white;padding:30px;border-radius:16px;box-shadow:0 8px 24px #0001}textarea{width:100%;min-height:140px;box-sizing:border-box;padding:14px;font-size:16px}button{padding:12px 22px;background:#0c827d;color:white;border:0;border-radius:9px;cursor:pointer}#result{white-space:pre-wrap;margin-top:20px}#error{color:#b42318}</style>
+</head><body><main><h1>📚 AI 학습 도우미</h1><p>학습 내용을 입력하고 요약해 보세요. 개인정보는 입력하지 마세요.</p>
+<textarea id="study" placeholder="예: 파이썬은 프로그래밍 언어입니다. 변수는 값을 저장합니다."></textarea><p><button id="summarize">요약하기</button></p><p id="error" role="alert"></p><section id="result" aria-live="polite"></section></main>
+<script>
+const input = document.querySelector('#study');
+const error = document.querySelector('#error');
+const result = document.querySelector('#result');
+document.querySelector('#summarize').addEventListener('click', () => {
+  // TODO 1: 입력값이 비어 있으면 오류 메시지를 표시하세요.
+  // TODO 2: 입력 문장에서 앞의 1~2문장을 선택해 요약으로 보여주세요.
+  // TODO 3: 요약 결과가 나오면 퀴즈를 추가해 보세요.
+  result.textContent = '여기에 요약 결과를 표시해 보세요.';
+});
+</script></body></html>
